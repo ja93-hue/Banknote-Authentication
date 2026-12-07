@@ -27,7 +27,7 @@ model = load_model()
 @st.cache_resource
 def load_scaler():
 
-    df = pd.read_csv("data/data.txt", header=None)
+    df = pd.read_csv("data.txt", header=None)
 
     df.columns = [
         "variance", "skewness",
